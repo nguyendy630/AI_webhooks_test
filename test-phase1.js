@@ -1,7 +1,11 @@
 // Testing Phase 1 webhook integration
-   
+  
    function calculateSum(a, b) {
      return a + b;
    }
-   
-   console.log('Sum:', calculateSum(5, 10));
+
+   function calculateDiff(a,b) {
+      return a - b;
+   }
+
+   console.log('Sum:', calculateDiff(5, 10));
