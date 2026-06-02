@@ -3,5 +3,9 @@
    function calculateSum(a, b) {
      return a + b;
    }
+
+   function calculateProduct(a, b) {
+      return a * b;
+   }
    
-   console.log('Sum:', calculateSum(5, 10));
+   console.log('Sum:', calculateProduct(5, 10));
